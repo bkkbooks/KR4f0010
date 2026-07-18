@@ -938,6 +938,7 @@ markers:
   - {type: line-break, offset: 2903, content: '', id: KR4f0010_SBCK_045-9b01}
   - {type: substitution, offset: 2917, original: 敎, replacement: 教, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20071}}
   - {type: punctuation, offset: 2918, content: (, id: KR4f0010_krp_045-bkkpn1}
+  - {type: voice, offset: 2918, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 2919, content: /, id: KR4f0010_krp_045-bkkpn2}
   - {type: punctuation, offset: 2920, content: ), id: KR4f0010_krp_045-bkkpn3}
   - {type: 'kr:newline', offset: 2922, content: '
@@ -1322,4 +1323,4 @@ markers:
 
       ', id: KR4f0010_krp_045-bkkkrnewl268}
   back: []
-hash: sha256:3dd4ffce811757538e9d3bba3a0b59c5f90344ba84b7f91e19bf2ef4002f425c
+hash: sha256:e607249a841db5b30d601fefb0452821f35e22bdcc97dabd095e361dd0c82f8f
